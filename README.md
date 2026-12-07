@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Madhushree! 
 
-<!--
-**Madhushree0302/Madhushree0302** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Computer Science with Data Science Student (2024–2027)
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst | Interested in Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- Python
+- SQL
+- Excel
+- R Programming
+- MySQL
+
+### 🌱 Currently Learning
+- Data Analytics
+- Data Cleaning and Transformation
+- Statistical Analysis
+- Data Visualization
+
+### 🎯 Career Interests
+- Data Analytics
+- Data Science
+- Business Intelligence
+- Problem Solving
+
+### 📂 Projects
+I'm currently building practical projects to strengthen my data analysis and programming skills.
+
+### 📫 Connect With Me
+- GitHub: [My Repositories](https://github.com/Madhushree0302)
+
+📍 Kanchipuram, Tamil Nadu, India
